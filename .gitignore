@@ -1,0 +1,15 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.joblib
+data/
+datasets/
+runs/
+outputs/
+artifacts/
+*.zip
+*.tar.gz
+*.env
