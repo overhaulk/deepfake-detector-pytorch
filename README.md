@@ -1,100 +1,34 @@
-# Deepfake Detector With PyTorch
+# Deepfake detection with PyTorch
 
-Computer vision project for detecting real vs fake face frames using PyTorch, transfer learning, and model evaluation.
+An EfficientNet-B0 training experiment on a small WildDeepfake frame subset. The previously quoted ROC-AUC of 0.964 is withdrawn as evidence of detector quality. The test set contains just one source sequence per class. Adjacent frames from either sequence cannot establish how the detector ranks unseen videos.
 
-## Overview
+## Reproduce the split audit
 
-This project builds a baseline deepfake detector from face-frame images. It uses a PyTorch training workflow with image transforms, train/validation/test splits, model checkpointing, and evaluation metrics.
-
-The current version is an honest baseline: the model shows strong ranking ability through ROC-AUC, but the default classification threshold still needs tuning before production-style claims.
-
-## Notebook
-
-- [Deepfake detector Colab notebook](notebooks/deepfake_detector_colab.ipynb)
-
-## Dataset
-
-Starter dataset: WildDeepfake starter subset prepared into PyTorch `ImageFolder` format.
-
-Expected structure:
+From the repository root, run `python audit_splits.py PATH_TO_PREPARED_IMAGEFOLDER`. The audit groups filenames by class and sequence prefix, checks cross-split sequence reuse, and rejects byte-identical PNGs across splits. On the locally available starter export it printed:
 
 ```text
-train/
-  real/
-  fake/
-val/
-  real/
-  fake/
-test/
-  real/
-  fake/
+split class frames sequences
+train fake 304 2
+train real 304 3
+val fake 61 1
+val real 61 1
+test fake 56 1
+test real 56 1
 ```
 
-The dataset itself is not included in this repository. See [dataset notes](docs/DATASET.md).
+Sequence IDs come from the prepared filenames. Distinct IDs alone cannot establish identity or original-video independence. The legacy notebook uses the real class as positive for its reported classification metrics. A future evaluation needs source-video provenance, more independent videos per class, fake-positive scores and a validation-only threshold before opening the test set.
 
-## Methods
+[Original training notebook](deepfake_detector_colab.ipynb) · [Dataset layout](DATASET.md) · [Code license](LICENSE)
 
-- PyTorch and TorchVision data loading
-- Transfer learning with a pretrained vision model
-- Binary classification for real vs fake face frames
-- Train/validation/test evaluation
-- Accuracy, precision, recall, F1, and ROC-AUC metrics
-- Planned Grad-CAM explainability upgrade
+Codex assisted with the split audit and the revision of the evaluation claims.
 
-## Results
+## Fresh CPU baseline
 
-Initial baseline metrics:
+[Notebook 02](02_evaluation.ipynb) and [the training script](evaluate_baseline.py) train a two-convolution network from random initialization for eight epochs on 32×32 RGB frames. The fake-class threshold maximizes validation F1, with ties broken by proximity to 0.5. Sequence scores average the frame probabilities before applying that same threshold. The CPU run used PyTorch 2.7.1, Pillow 13.0.0 and seed 42.
 
-| Metric | Value |
-|---|---:|
-| Accuracy | 0.5446 |
-| Precision | 1.0000 |
-| Recall | 0.0893 |
-| F1 | 0.1639 |
-| ROC-AUC | 0.9640 |
+| Test unit | Count | True positives | False positives | False negatives | True negatives | Fake F1 | ROC-AUC |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Frame | 112 | 56 | 56 | 0 | 0 | 0.6667 | 0.2844 |
+| Source sequence | 2 | 1 | 1 | 0 | 0 | 0.6667 | 0.0000 |
 
-Class mapping:
-
-```python
-{'fake': 0, 'real': 1}
-```
-
-Important note: the precision, recall, and F1 values above were computed with `real` as the positive class. For final deepfake reporting, fake-class metrics and threshold tuning should be added.
-
-## Interpretation
-
-The high ROC-AUC suggests the model can rank real/fake examples well. The weak default-threshold classification metrics show that the decision threshold or class handling needs improvement. This is a useful modeling lesson: a model can have good ranking performance but still perform poorly at a default classification threshold.
-
-## Limitations
-
-- Starter dataset is small and should not be treated as a production benchmark.
-- Deepfake detection often fails under unseen generation methods, compression, blur, and lighting changes.
-- Video-level inference is not yet implemented.
-- Grad-CAM explainability is planned but not finalized in this baseline.
-
-## Next Improvements
-
-- Recompute fake-class precision, recall, and F1.
-- Tune classification threshold using validation ROC/PR curves.
-- Add Grad-CAM visual explanations.
-- Add video frame extraction and video-level aggregation.
-- Train on a larger WildDeepfake subset.
-- Evaluate cross-dataset generalization on FaceForensics++ or Celeb-DF.
-
-## Tech Stack
-
-- Python
-- PyTorch
-- TorchVision
-- scikit-learn
-- NumPy
-- Matplotlib
-- Google Colab
-
-## Resume Bullet
-
-Built a PyTorch-based deepfake detection baseline using transfer learning on real/fake face-frame data, evaluated with accuracy, precision, recall, F1, and ROC-AUC, and identified threshold-tuning limitations through metric analysis.
-
-## License
-
-Code is released under the MIT License. Dataset usage must follow the original dataset license and terms.
+The model called every test frame fake. Its fake-class F1 equals the always-fake baseline on this balanced sample. With only two sequences the sequence AUC describes a single pair. This experiment uses a different architecture from the historical EfficientNet notebook. [Recorded output](starter-evaluation.json)
