@@ -24,7 +24,7 @@ Codex assisted with the split audit and the revision of the evaluation claims.
 
 ## Fresh CPU baseline
 
-[Notebook 02](02_evaluation.ipynb) and [the training script](evaluate_baseline.py) train a two-convolution network from random initialization for eight epochs on 32×32 RGB frames. The fake-class threshold maximizes validation F1, with ties broken by proximity to 0.5. Sequence scores average the frame probabilities before applying that same threshold. The CPU run used PyTorch 2.7.1, Pillow 13.0.0 and seed 42.
+[Notebook 02](02_evaluation.ipynb) and [the training script](evaluate_baseline.py) train a two-convolution network from random initialization for eight epochs on 32×32 RGB frames. The fake-class threshold maximizes validation F1, with ties broken by proximity to 0.5. Sequence scores average the frame probabilities before applying that same threshold. Run `python -m pip install torch==2.7.1 numpy pillow`, then `python evaluate_baseline.py PATH_TO_PREPARED_IMAGEFOLDER`. Notebook 02 also contains the saved output from a local Jupyter run. The CPU run used PyTorch 2.7.1, Pillow 13.0.0 and seed 42.
 
 | Test unit | Count | True positives | False positives | False negatives | True negatives | Fake F1 | ROC-AUC |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
