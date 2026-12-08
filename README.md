@@ -1,5 +1,18 @@
 # Deepfake detection with PyTorch
 
+## Held-out accuracy
+
+The FaceForensics++ specialist with a WildDeepfake-trained linear head reached **79.17% archive accuracy and 77.08% frame accuracy** on the original benchmark. A second test used 36 additional archives with the decision rules frozen. The two-model ensemble reached the 78% frame target on this replication and fell one correct archive short of the archive target. Neither candidate met both targets on either cohort.
+
+| Candidate | Original archives | Original frames | Replication archives | Replication frames |
+| --- | ---: | ---: | ---: | ---: |
+| GenD CLIP-L/14 | 38/48 (79.17%) | 111/144 (77.08%) | 28/36 (77.78%) | 83/108 (76.85%) |
+| CLIP + DINOv3 ensemble | 34/48 (70.83%) | 104/144 (72.22%) | 29/36 (80.56%) | 85/108 (78.70%) |
+
+On the replication set the ensemble caught all 18 fake archives and flagged seven of 18 real archives. The two cohorts contain different archives from the same dataset. The goal is strictly above 83% archive accuracy and at least 78% frame accuracy on the same cohort. CI recomputes accuracy from the recorded predictions. [Run these detectors](FORENSIC_MODEL.md) · [Evaluation files](evaluation/)
+
+## Lightweight v0.2.0 detector
+
 A CPU image classifier for cropped face frames. On a balanced sample of the official WildDeepfake test partition, the detector correctly classified **33 of 48 archives (68.75%)** after averaging three frame scores per archive. [Trained checkpoint](https://github.com/overhaulk/deepfake-detector-pytorch/releases/tag/v0.2.0) · [Scores for every test frame](evaluation/archive-benchmark.json)
 
 | Evaluation unit | Starter CNN on this split | MobileNetV3 + texture features |

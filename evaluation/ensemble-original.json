@@ -1,0 +1,601 @@
+{
+  "frames": {
+    "n": 144,
+    "tp": 53,
+    "fp": 21,
+    "fn": 19,
+    "tn": 51,
+    "fake_f1": 0.726027397260274,
+    "auc": 0.8279320987654321,
+    "accuracy": 0.7222222222222222
+  },
+  "archives": {
+    "n": 48,
+    "tp": 17,
+    "fp": 7,
+    "fn": 7,
+    "tn": 17,
+    "fake_f1": 0.7083333333333334,
+    "auc": 0.8506944444444444,
+    "accuracy": 0.7083333333333334
+  },
+  "meets_target": false,
+  "predictions": [
+    {
+      "file": "test/fake/fake_test-43_0.png",
+      "margin": 0.22123454889678695
+    },
+    {
+      "file": "test/fake/fake_test-43_1.png",
+      "margin": 0.21023088719940752
+    },
+    {
+      "file": "test/fake/fake_test-43_2.png",
+      "margin": 0.19252975699456581
+    },
+    {
+      "file": "test/fake/fake_test-5_0.png",
+      "margin": 0.16317071353770274
+    },
+    {
+      "file": "test/fake/fake_test-5_1.png",
+      "margin": 0.16160721071336376
+    },
+    {
+      "file": "test/fake/fake_test-5_2.png",
+      "margin": 0.13056980454067252
+    },
+    {
+      "file": "test/fake/fake_test-32_0.png",
+      "margin": 0.07521463772974951
+    },
+    {
+      "file": "test/fake/fake_test-32_1.png",
+      "margin": 0.11487330139138158
+    },
+    {
+      "file": "test/fake/fake_test-32_2.png",
+      "margin": 0.15157055587560686
+    },
+    {
+      "file": "test/fake/fake_test-62_0.png",
+      "margin": -0.0762269685644783
+    },
+    {
+      "file": "test/fake/fake_test-62_1.png",
+      "margin": 0.047715418710443824
+    },
+    {
+      "file": "test/fake/fake_test-62_2.png",
+      "margin": -0.10333662697975005
+    },
+    {
+      "file": "test/fake/fake_test-106_0.png",
+      "margin": -0.1821634647835716
+    },
+    {
+      "file": "test/fake/fake_test-106_1.png",
+      "margin": -0.11407673762407744
+    },
+    {
+      "file": "test/fake/fake_test-106_2.png",
+      "margin": -0.07907933376509249
+    },
+    {
+      "file": "test/fake/fake_test-11_0.png",
+      "margin": 0.20058066743930042
+    },
+    {
+      "file": "test/fake/fake_test-11_1.png",
+      "margin": 0.05108262677373285
+    },
+    {
+      "file": "test/fake/fake_test-11_2.png",
+      "margin": 0.1240862304596807
+    },
+    {
+      "file": "test/fake/fake_test-39_0.png",
+      "margin": 0.24306605386147273
+    },
+    {
+      "file": "test/fake/fake_test-39_1.png",
+      "margin": 0.14923742817849345
+    },
+    {
+      "file": "test/fake/fake_test-39_2.png",
+      "margin": 0.14440730495850834
+    },
+    {
+      "file": "test/fake/fake_test-72_0.png",
+      "margin": -0.028140388158842955
+    },
+    {
+      "file": "test/fake/fake_test-72_1.png",
+      "margin": -0.11265698216976297
+    },
+    {
+      "file": "test/fake/fake_test-72_2.png",
+      "margin": -0.009580331642040557
+    },
+    {
+      "file": "test/fake/fake_test-13_0.png",
+      "margin": -0.12173335206939362
+    },
+    {
+      "file": "test/fake/fake_test-13_1.png",
+      "margin": -0.11343722773241113
+    },
+    {
+      "file": "test/fake/fake_test-13_2.png",
+      "margin": -0.1110152598137305
+    },
+    {
+      "file": "test/fake/fake_test-88_0.png",
+      "margin": -0.040064002662599046
+    },
+    {
+      "file": "test/fake/fake_test-88_1.png",
+      "margin": 0.02198796513893858
+    },
+    {
+      "file": "test/fake/fake_test-88_2.png",
+      "margin": -0.019765352988328294
+    },
+    {
+      "file": "test/fake/fake_test-46_0.png",
+      "margin": 0.11655699453442145
+    },
+    {
+      "file": "test/fake/fake_test-46_1.png",
+      "margin": 0.04986140332243283
+    },
+    {
+      "file": "test/fake/fake_test-46_2.png",
+      "margin": 0.1499763123135246
+    },
+    {
+      "file": "test/fake/fake_test-41_0.png",
+      "margin": 0.16585168444769843
+    },
+    {
+      "file": "test/fake/fake_test-41_1.png",
+      "margin": 0.0768027621009778
+    },
+    {
+      "file": "test/fake/fake_test-41_2.png",
+      "margin": 0.23174908453656284
+    },
+    {
+      "file": "test/fake/fake_test-99_0.png",
+      "margin": 0.13688038662317453
+    },
+    {
+      "file": "test/fake/fake_test-99_1.png",
+      "margin": 0.13434496093406484
+    },
+    {
+      "file": "test/fake/fake_test-99_2.png",
+      "margin": 0.13339270518103608
+    },
+    {
+      "file": "test/fake/fake_test-33_0.png",
+      "margin": -0.13447093844762542
+    },
+    {
+      "file": "test/fake/fake_test-33_1.png",
+      "margin": -0.008761276605519924
+    },
+    {
+      "file": "test/fake/fake_test-33_2.png",
+      "margin": -0.039770545197835655
+    },
+    {
+      "file": "test/fake/fake_test-19_0.png",
+      "margin": 0.17759653677196768
+    },
+    {
+      "file": "test/fake/fake_test-19_1.png",
+      "margin": 0.16613696028952685
+    },
+    {
+      "file": "test/fake/fake_test-19_2.png",
+      "margin": 0.12650564778632695
+    },
+    {
+      "file": "test/fake/fake_test-102_0.png",
+      "margin": 0.20769691531527612
+    },
+    {
+      "file": "test/fake/fake_test-102_1.png",
+      "margin": 0.22998904823572952
+    },
+    {
+      "file": "test/fake/fake_test-102_2.png",
+      "margin": 0.2233570619100797
+    },
+    {
+      "file": "test/fake/fake_test-82_0.png",
+      "margin": -0.03206763065756457
+    },
+    {
+      "file": "test/fake/fake_test-82_1.png",
+      "margin": -0.0675796770621169
+    },
+    {
+      "file": "test/fake/fake_test-82_2.png",
+      "margin": -0.07060601071876221
+    },
+    {
+      "file": "test/fake/fake_test-4_0.png",
+      "margin": 0.2587561624348534
+    },
+    {
+      "file": "test/fake/fake_test-4_1.png",
+      "margin": 0.20833467220806068
+    },
+    {
+      "file": "test/fake/fake_test-4_2.png",
+      "margin": 0.24097239375504115
+    },
+    {
+      "file": "test/fake/fake_test-51_0.png",
+      "margin": 0.16684915741916584
+    },
+    {
+      "file": "test/fake/fake_test-51_1.png",
+      "margin": 0.1039011063420886
+    },
+    {
+      "file": "test/fake/fake_test-51_2.png",
+      "margin": 0.13864576791039784
+    },
+    {
+      "file": "test/fake/fake_test-57_0.png",
+      "margin": 0.13996685525885055
+    },
+    {
+      "file": "test/fake/fake_test-57_1.png",
+      "margin": 0.16837551836453413
+    },
+    {
+      "file": "test/fake/fake_test-57_2.png",
+      "margin": 0.017306491817521197
+    },
+    {
+      "file": "test/fake/fake_test-89_0.png",
+      "margin": 0.17743061622019368
+    },
+    {
+      "file": "test/fake/fake_test-89_1.png",
+      "margin": 0.19581001721076635
+    },
+    {
+      "file": "test/fake/fake_test-89_2.png",
+      "margin": 0.098342093922961
+    },
+    {
+      "file": "test/fake/fake_test-10_0.png",
+      "margin": 0.23250058404594942
+    },
+    {
+      "file": "test/fake/fake_test-10_1.png",
+      "margin": 0.30443945595376637
+    },
+    {
+      "file": "test/fake/fake_test-10_2.png",
+      "margin": 0.25093390699766044
+    },
+    {
+      "file": "test/fake/fake_test-7_0.png",
+      "margin": 0.16678838372820548
+    },
+    {
+      "file": "test/fake/fake_test-7_1.png",
+      "margin": 0.2483975335719356
+    },
+    {
+      "file": "test/fake/fake_test-7_2.png",
+      "margin": 0.22868631412412938
+    },
+    {
+      "file": "test/fake/fake_test-42_0.png",
+      "margin": 0.27247625203411535
+    },
+    {
+      "file": "test/fake/fake_test-42_1.png",
+      "margin": 0.283432188603603
+    },
+    {
+      "file": "test/fake/fake_test-42_2.png",
+      "margin": 0.18844551599632225
+    },
+    {
+      "file": "test/real/real_test-79_0.png",
+      "margin": 0.16375657056506449
+    },
+    {
+      "file": "test/real/real_test-79_1.png",
+      "margin": 0.07861184090633244
+    },
+    {
+      "file": "test/real/real_test-79_2.png",
+      "margin": 0.09527218228083889
+    },
+    {
+      "file": "test/real/real_test-9_0.png",
+      "margin": 0.039457760979079826
+    },
+    {
+      "file": "test/real/real_test-9_1.png",
+      "margin": 0.15833556365898604
+    },
+    {
+      "file": "test/real/real_test-9_2.png",
+      "margin": -0.007001524555326849
+    },
+    {
+      "file": "test/real/real_test-73_0.png",
+      "margin": -0.05515401718120941
+    },
+    {
+      "file": "test/real/real_test-73_1.png",
+      "margin": 0.03189889151953257
+    },
+    {
+      "file": "test/real/real_test-73_2.png",
+      "margin": -0.08195320307063533
+    },
+    {
+      "file": "test/real/real_test-45_0.png",
+      "margin": -0.16427911624058256
+    },
+    {
+      "file": "test/real/real_test-45_1.png",
+      "margin": -0.10071921635304512
+    },
+    {
+      "file": "test/real/real_test-45_2.png",
+      "margin": -0.16427911624058256
+    },
+    {
+      "file": "test/real/real_test-82_0.png",
+      "margin": -0.11324098082464648
+    },
+    {
+      "file": "test/real/real_test-82_1.png",
+      "margin": -0.07867400734953042
+    },
+    {
+      "file": "test/real/real_test-82_2.png",
+      "margin": -0.11235358508486645
+    },
+    {
+      "file": "test/real/real_test-66_0.png",
+      "margin": -0.23037988796120537
+    },
+    {
+      "file": "test/real/real_test-66_1.png",
+      "margin": -0.22333300636856088
+    },
+    {
+      "file": "test/real/real_test-66_2.png",
+      "margin": -0.19825259130340944
+    },
+    {
+      "file": "test/real/real_test-15_0.png",
+      "margin": -0.2056458029138484
+    },
+    {
+      "file": "test/real/real_test-15_1.png",
+      "margin": -0.12794427985543533
+    },
+    {
+      "file": "test/real/real_test-15_2.png",
+      "margin": -0.07753397765378947
+    },
+    {
+      "file": "test/real/real_test-8_0.png",
+      "margin": -0.06967227348891317
+    },
+    {
+      "file": "test/real/real_test-8_1.png",
+      "margin": -0.09898788777066367
+    },
+    {
+      "file": "test/real/real_test-8_2.png",
+      "margin": -0.016680569074414286
+    },
+    {
+      "file": "test/real/real_test-92_0.png",
+      "margin": -0.21002414205284037
+    },
+    {
+      "file": "test/real/real_test-92_1.png",
+      "margin": -0.16641800753638458
+    },
+    {
+      "file": "test/real/real_test-92_2.png",
+      "margin": -0.16192806291948075
+    },
+    {
+      "file": "test/real/real_test-74_0.png",
+      "margin": 0.02005218659276395
+    },
+    {
+      "file": "test/real/real_test-74_1.png",
+      "margin": 0.0005952193795544791
+    },
+    {
+      "file": "test/real/real_test-74_2.png",
+      "margin": 0.004664387351120319
+    },
+    {
+      "file": "test/real/real_test-93_0.png",
+      "margin": -0.1781806620461199
+    },
+    {
+      "file": "test/real/real_test-93_1.png",
+      "margin": -0.15775530079315278
+    },
+    {
+      "file": "test/real/real_test-93_2.png",
+      "margin": -0.1053892209076652
+    },
+    {
+      "file": "test/real/real_test-29_0.png",
+      "margin": -0.15239870765313893
+    },
+    {
+      "file": "test/real/real_test-29_1.png",
+      "margin": -0.23917807858445592
+    },
+    {
+      "file": "test/real/real_test-29_2.png",
+      "margin": -0.18023084242186915
+    },
+    {
+      "file": "test/real/real_test-78_0.png",
+      "margin": -0.026315663631444802
+    },
+    {
+      "file": "test/real/real_test-78_1.png",
+      "margin": -0.12998394033024185
+    },
+    {
+      "file": "test/real/real_test-78_2.png",
+      "margin": -0.0595132790190519
+    },
+    {
+      "file": "test/real/real_test-3_0.png",
+      "margin": 0.14672403410028229
+    },
+    {
+      "file": "test/real/real_test-3_1.png",
+      "margin": 0.06038528594597595
+    },
+    {
+      "file": "test/real/real_test-3_2.png",
+      "margin": -0.019493421091968194
+    },
+    {
+      "file": "test/real/real_test-37_0.png",
+      "margin": -0.10209087833913097
+    },
+    {
+      "file": "test/real/real_test-37_1.png",
+      "margin": 0.03199748362534921
+    },
+    {
+      "file": "test/real/real_test-37_2.png",
+      "margin": -0.0428568361207001
+    },
+    {
+      "file": "test/real/real_test-26_0.png",
+      "margin": -0.059228670654330906
+    },
+    {
+      "file": "test/real/real_test-26_1.png",
+      "margin": -0.17069722017866973
+    },
+    {
+      "file": "test/real/real_test-26_2.png",
+      "margin": -0.15683500406929915
+    },
+    {
+      "file": "test/real/real_test-50_0.png",
+      "margin": -0.2677555097637383
+    },
+    {
+      "file": "test/real/real_test-50_1.png",
+      "margin": -0.2514714658374883
+    },
+    {
+      "file": "test/real/real_test-50_2.png",
+      "margin": -0.2840087796595544
+    },
+    {
+      "file": "test/real/real_test-13_0.png",
+      "margin": -0.3175588082945211
+    },
+    {
+      "file": "test/real/real_test-13_1.png",
+      "margin": -0.2190837568606521
+    },
+    {
+      "file": "test/real/real_test-13_2.png",
+      "margin": -0.22012407704097753
+    },
+    {
+      "file": "test/real/real_test-53_0.png",
+      "margin": 0.09584343174512894
+    },
+    {
+      "file": "test/real/real_test-53_1.png",
+      "margin": 0.15008329338061144
+    },
+    {
+      "file": "test/real/real_test-53_2.png",
+      "margin": 0.11650074600996338
+    },
+    {
+      "file": "test/real/real_test-24_0.png",
+      "margin": 0.0125295964828957
+    },
+    {
+      "file": "test/real/real_test-24_1.png",
+      "margin": 0.04202217471102965
+    },
+    {
+      "file": "test/real/real_test-24_2.png",
+      "margin": 0.018637607122266475
+    },
+    {
+      "file": "test/real/real_test-16_0.png",
+      "margin": -0.22394549998551527
+    },
+    {
+      "file": "test/real/real_test-16_1.png",
+      "margin": -0.10650003141834685
+    },
+    {
+      "file": "test/real/real_test-16_2.png",
+      "margin": -0.04598125162307892
+    },
+    {
+      "file": "test/real/real_test-81_0.png",
+      "margin": 0.10846130286778927
+    },
+    {
+      "file": "test/real/real_test-81_1.png",
+      "margin": 0.24167320541646836
+    },
+    {
+      "file": "test/real/real_test-81_2.png",
+      "margin": 0.1647392853970176
+    },
+    {
+      "file": "test/real/real_test-51_0.png",
+      "margin": -0.014825367995474792
+    },
+    {
+      "file": "test/real/real_test-51_1.png",
+      "margin": -0.12888404997541483
+    },
+    {
+      "file": "test/real/real_test-51_2.png",
+      "margin": -0.11431865185464576
+    },
+    {
+      "file": "test/real/real_test-91_0.png",
+      "margin": -0.06403233406912345
+    },
+    {
+      "file": "test/real/real_test-91_1.png",
+      "margin": -0.19468309736198108
+    },
+    {
+      "file": "test/real/real_test-91_2.png",
+      "margin": -0.03900951416037007
+    }
+  ]
+}

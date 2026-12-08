@@ -1,18 +1,14 @@
 """Average the two validation-calibrated specialist margins with fixed equal weights."""
 import argparse
 import gc
-from hashlib import sha256
 import json
 from pathlib import Path
 
 import numpy as np
 import torch
 
-from forensic_detector import ForensicEncoder, meets_target, scores
+from forensic_detector import EVALUATION, ForensicEncoder, meets_target, scores, test_paths
 from train_detector import pool_scores, report
-
-EVALUATION = Path(__file__).parent / "evaluation"
-
 
 def mean_margin(paths, clip, dino):
     total = np.zeros(len(paths))
@@ -26,21 +22,6 @@ def mean_margin(paths, clip, dino):
         del model
         gc.collect()
     return total / 2
-
-
-def test_paths(root, replication):
-    original = json.loads((EVALUATION / "frame-manifest.json").read_text())
-    rows = json.loads((EVALUATION / "replication-manifest.json").read_text()) if replication else original
-    if replication:
-        for field in ("archive", "sha256"):
-            if {r[field] for r in original} & {r[field] for r in rows}:
-                raise ValueError(f"Replication overlap in {field}")
-    rows = [r for r in rows if r["file"].startswith("test/")]
-    paths = [root / r["file"] for r in rows]
-    for row, path in zip(rows, paths, strict=True):
-        if sha256(path.read_bytes()).hexdigest() != row["sha256"]:
-            raise ValueError(f"Unexpected frame content: {path.name}")
-    return paths
 
 
 def main():

@@ -1,4 +1,4 @@
-from collections import Counter
+from collections import Counter, defaultdict
 import json
 import unittest
 from ensemble_detector import EVALUATION
@@ -29,3 +29,22 @@ class ForensicDecisionTests(unittest.TestCase):
         self.assertEqual(len(counts), 36)
         self.assertEqual(set(counts.values()), {3})
         self.assertEqual(Counter(r["file"].split("/")[1] for r in repeat), {"real":54, "fake":54})
+
+    def test_published_metrics_match_frame_predictions(self):
+        for model in ("forensic-clip", "ensemble"):
+            for cohort in ("original", "replication"):
+                suffix = "test" if (model, cohort) == ("forensic-clip", "original") else cohort
+                result = json.loads((EVALUATION / f"{model}-{suffix}.json").read_text())
+                threshold = json.loads((EVALUATION/"forensic-rule.json").read_text())["threshold"] if model == "forensic-clip" else 0
+                groups = defaultdict(list)
+                correct = 0
+                for prediction in result["predictions"]:
+                    path = prediction["file"]
+                    score = prediction["fake_score" if model == "forensic-clip" else "margin"]
+                    fake = path.split("/")[1] == "fake"
+                    correct += int((score >= threshold) == fake)
+                    groups[(fake, path.rsplit("_", 1)[0])].append(score)
+                self.assertAlmostEqual(correct / len(result["predictions"]), result["frames"]["accuracy"])
+                correct_groups = sum(bool(np.mean(v) >= threshold) == fake for (fake, _), v in groups.items())
+                self.assertAlmostEqual(correct_groups / len(groups), result["archives"]["accuracy"])
+                self.assertEqual(result["meets_target"], meets_target(result["archives"]["accuracy"], result["frames"]["accuracy"]))

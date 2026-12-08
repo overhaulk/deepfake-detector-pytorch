@@ -16,6 +16,9 @@ from transformers import CLIPImageProcessor, CLIPVisionConfig, CLIPVisionModel, 
 from train_detector import pool_scores, report
 
 
+EVALUATION = Path(__file__).parent / "evaluation"
+
+
 class ForensicEncoder:
     def __init__(self, weights):
         with weights.open("rb") as stream:
@@ -77,6 +80,21 @@ def meets_target(archive_accuracy, frame_accuracy):
     return bool(archive_accuracy > 0.83 and frame_accuracy >= 0.78)
 
 
+def test_paths(root, replication):
+    original = json.loads((EVALUATION / "frame-manifest.json").read_text())
+    rows = json.loads((EVALUATION / "replication-manifest.json").read_text()) if replication else original
+    if replication:
+        for field in ("archive", "sha256"):
+            if {r[field] for r in original} & {r[field] for r in rows}:
+                raise ValueError(f"Replication overlap in {field}")
+    rows = [r for r in rows if r["file"].startswith("test/")]
+    paths = [root / r["file"] for r in rows]
+    for row, path in zip(rows, paths, strict=True):
+        if sha256(path.read_bytes()).hexdigest() != row["sha256"]:
+            raise ValueError(f"Unexpected frame content: {path.name}")
+    return paths
+
+
 def read_split(root, split):
     manifest = json.loads((Path(__file__).parent/"evaluation/frame-manifest.json").read_text())
     rows = [row for row in manifest if row["file"].startswith(split + "/")]
@@ -111,7 +129,7 @@ def fit(net, root):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=("fit", "evaluate", "predict"))
+    parser.add_argument("mode", choices=("fit", "evaluate", "replication", "predict"))
     parser.add_argument("weights", type=Path)
     parser.add_argument("input", type=Path)
     parser.add_argument("rule", type=Path)
@@ -131,7 +149,11 @@ def main():
         score = float(scores(rule, x, raw)[0])
         print(json.dumps(dict(fake_score=score, label="fake" if score >= rule["threshold"] else "real")))
         return
-    paths, labels = read_split(args.input, "test")
+    if args.mode == "replication":
+        paths = test_paths(args.input, replication=True)
+        labels = np.array([int(p.parent.name == "fake") for p in paths])
+    else:
+        paths, labels = read_split(args.input, "test")
     x, raw = net.extract(paths)
     prob = scores(rule, x, raw)
     targets, pooled = pool_scores(paths, labels, prob)
