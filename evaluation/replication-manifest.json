@@ -1,0 +1,650 @@
+[
+  {
+    "file": "test/fake/fake_test-24_0.png",
+    "archive": "deepfake_in_the_wild/fake_test/24.tar.gz",
+    "member": "./24/fake/62/1753.png",
+    "sha256": "04a524c0daca4e56876e67a2978c1cbce825d3823d3a26d3e7c6cb8553c949d6"
+  },
+  {
+    "file": "test/fake/fake_test-24_1.png",
+    "archive": "deepfake_in_the_wild/fake_test/24.tar.gz",
+    "member": "./24/fake/62/1854.png",
+    "sha256": "bb1f000f235666f3f15a9ddb42c63a9acdf882a403e31eb86ed0e623eba1c9b2"
+  },
+  {
+    "file": "test/fake/fake_test-24_2.png",
+    "archive": "deepfake_in_the_wild/fake_test/24.tar.gz",
+    "member": "./24/fake/62/1822.png",
+    "sha256": "bdb9363c77737bcb63199826cdd18968333223528b61a90ff0cf8a48451a820e"
+  },
+  {
+    "file": "test/fake/fake_test-18_0.png",
+    "archive": "deepfake_in_the_wild/fake_test/18.tar.gz",
+    "member": "./18/fake/189/2767.png",
+    "sha256": "b785afbbec29becd36084f309055bcb1c3694eab6be42013824f90a067ba53be"
+  },
+  {
+    "file": "test/fake/fake_test-18_1.png",
+    "archive": "deepfake_in_the_wild/fake_test/18.tar.gz",
+    "member": "./18/fake/189/2847.png",
+    "sha256": "ad6ca174b658ac91be0b5e190369705f65219c746a03bd7eed4c4bcf8ff92429"
+  },
+  {
+    "file": "test/fake/fake_test-18_2.png",
+    "archive": "deepfake_in_the_wild/fake_test/18.tar.gz",
+    "member": "./18/fake/189/2903.png",
+    "sha256": "eede3ee6b10cfc12421c075b70884ce7ba37b086bb3337a94c398795d330eb54"
+  },
+  {
+    "file": "test/fake/fake_test-91_0.png",
+    "archive": "deepfake_in_the_wild/fake_test/91.tar.gz",
+    "member": "./91/fake/33/1529.png",
+    "sha256": "d2e2d48f0227f900150ea7c496f46d3eb222060eebd337794222acf5970ff898"
+  },
+  {
+    "file": "test/fake/fake_test-91_1.png",
+    "archive": "deepfake_in_the_wild/fake_test/91.tar.gz",
+    "member": "./91/fake/33/1523.png",
+    "sha256": "fa185f740bfd4e4ae591ff8dd791d237076cf7d088ea057891207f6b2c639527"
+  },
+  {
+    "file": "test/fake/fake_test-91_2.png",
+    "archive": "deepfake_in_the_wild/fake_test/91.tar.gz",
+    "member": "./91/fake/33/1552.png",
+    "sha256": "4edd7ebcaa13ecef1f803f211986b673a31849f858d05bfb27bcc874868c65d9"
+  },
+  {
+    "file": "test/fake/fake_test-55_0.png",
+    "archive": "deepfake_in_the_wild/fake_test/55.tar.gz",
+    "member": "./55/fake/28/601.png",
+    "sha256": "23b4b3fba658946cf25d4ed4fb4011e7afba7e31f644048b7f0804e5e976b700"
+  },
+  {
+    "file": "test/fake/fake_test-55_1.png",
+    "archive": "deepfake_in_the_wild/fake_test/55.tar.gz",
+    "member": "./55/fake/28/572.png",
+    "sha256": "46c298aa40559e1abb41338a91ce7e5f833b51a23ba5b3d30b24be5238c9992a"
+  },
+  {
+    "file": "test/fake/fake_test-55_2.png",
+    "archive": "deepfake_in_the_wild/fake_test/55.tar.gz",
+    "member": "./55/fake/28/657.png",
+    "sha256": "c6477d91c1abe03d8b382f407ffc0417c25aafc92fe0ac3b038ab0d7ef6d7e1e"
+  },
+  {
+    "file": "test/fake/fake_test-9_0.png",
+    "archive": "deepfake_in_the_wild/fake_test/9.tar.gz",
+    "member": "./9/fake/84/736.png",
+    "sha256": "0c9688b265df5ee28d1a4d62ce39e3746e4ab8e588ddb53e6e9678a12033f345"
+  },
+  {
+    "file": "test/fake/fake_test-9_1.png",
+    "archive": "deepfake_in_the_wild/fake_test/9.tar.gz",
+    "member": "./9/fake/84/718.png",
+    "sha256": "9996b0ee5e58baead4ecc1d357cd14b9b5982367abe6ac31fab3d09b4d9cd17e"
+  },
+  {
+    "file": "test/fake/fake_test-9_2.png",
+    "archive": "deepfake_in_the_wild/fake_test/9.tar.gz",
+    "member": "./9/fake/84/745.png",
+    "sha256": "ea506ce34d67c14df8fbe9290d6b6e2e9638af6bfce41a987efeed82c34a6615"
+  },
+  {
+    "file": "test/fake/fake_test-103_0.png",
+    "archive": "deepfake_in_the_wild/fake_test/103.tar.gz",
+    "member": "./103/fake/6/736.png",
+    "sha256": "fb3253ba4f17557367e288d87f25159987f0b4492a7640eed9ae9b1d5aee4f1b"
+  },
+  {
+    "file": "test/fake/fake_test-103_1.png",
+    "archive": "deepfake_in_the_wild/fake_test/103.tar.gz",
+    "member": "./103/fake/6/718.png",
+    "sha256": "cf01fd4026751d1065bc09ffa9b907b0fdbe8f45bfe2de69390a9ff6798c1768"
+  },
+  {
+    "file": "test/fake/fake_test-103_2.png",
+    "archive": "deepfake_in_the_wild/fake_test/103.tar.gz",
+    "member": "./103/fake/6/745.png",
+    "sha256": "a5e45c290d8d51a0e6f4f161441b0bed9357be219200cd8f9379bb16bcba574c"
+  },
+  {
+    "file": "test/fake/fake_test-63_0.png",
+    "archive": "deepfake_in_the_wild/fake_test/63.tar.gz",
+    "member": "./63/fake/21/168.png",
+    "sha256": "76d8ec9a53b1121662ce82ec9ea8bb9d8baf9835e7b00787bca43e0019710f2d"
+  },
+  {
+    "file": "test/fake/fake_test-63_1.png",
+    "archive": "deepfake_in_the_wild/fake_test/63.tar.gz",
+    "member": "./63/fake/21/191.png",
+    "sha256": "485ab0dac19befa07919182ab021efa4245a9ca9aab44281bd91cfd199190751"
+  },
+  {
+    "file": "test/fake/fake_test-63_2.png",
+    "archive": "deepfake_in_the_wild/fake_test/63.tar.gz",
+    "member": "./63/fake/21/129.png",
+    "sha256": "cad80f43ca083f42300179515b64f83f1bf2376e153757729091c5fba784a2d4"
+  },
+  {
+    "file": "test/fake/fake_test-90_0.png",
+    "archive": "deepfake_in_the_wild/fake_test/90.tar.gz",
+    "member": "./90/fake/0/87.png",
+    "sha256": "e02a7df7ff5033e15b70ea0fc6a828d0125c39adfc1b98946bc31d96a8fdfb02"
+  },
+  {
+    "file": "test/fake/fake_test-90_1.png",
+    "archive": "deepfake_in_the_wild/fake_test/90.tar.gz",
+    "member": "./90/fake/0/75.png",
+    "sha256": "1e3de5aeed26bff8b1355af41053cb4b0b4b2dd7843cb3fc84ce9ab15af8ceec"
+  },
+  {
+    "file": "test/fake/fake_test-90_2.png",
+    "archive": "deepfake_in_the_wild/fake_test/90.tar.gz",
+    "member": "./90/fake/0/47.png",
+    "sha256": "c84b0c58fc1717dcd50a65213710f41a1ae5cf34c5f710e2aecc41fad0db78ca"
+  },
+  {
+    "file": "test/fake/fake_test-107_0.png",
+    "archive": "deepfake_in_the_wild/fake_test/107.tar.gz",
+    "member": "./107/fake/90/3416.png",
+    "sha256": "1de88893859da819027825d941b32ef4a945c7c5fd198285b0ddf5dc9a5a443f"
+  },
+  {
+    "file": "test/fake/fake_test-107_1.png",
+    "archive": "deepfake_in_the_wild/fake_test/107.tar.gz",
+    "member": "./107/fake/90/3398.png",
+    "sha256": "36abc7483574a85d52f98794f580d2f3211034b0c7fc916f71b9fecf23e627e1"
+  },
+  {
+    "file": "test/fake/fake_test-107_2.png",
+    "archive": "deepfake_in_the_wild/fake_test/107.tar.gz",
+    "member": "./107/fake/90/3397.png",
+    "sha256": "24a5662bc9da4d32e936c0daf7be02d4e1849e38347d6828e8d892bb8dd5ece3"
+  },
+  {
+    "file": "test/fake/fake_test-58_0.png",
+    "archive": "deepfake_in_the_wild/fake_test/58.tar.gz",
+    "member": "./58/fake/62/1168.png",
+    "sha256": "7d50e20c807aaec1c767bb91c0cc211ee27abe1a2b7241b1154aae0feaca9f1f"
+  },
+  {
+    "file": "test/fake/fake_test-58_1.png",
+    "archive": "deepfake_in_the_wild/fake_test/58.tar.gz",
+    "member": "./58/fake/62/1322.png",
+    "sha256": "7fe8fb63f75b96a9e3ffa77006a1395223d0eb6c80895cbfb0c155a2b54b9f56"
+  },
+  {
+    "file": "test/fake/fake_test-58_2.png",
+    "archive": "deepfake_in_the_wild/fake_test/58.tar.gz",
+    "member": "./58/fake/62/1159.png",
+    "sha256": "d7657c3ce86297e0f57958ae9a9ea8e62b097110e84905186880da67db098d8f"
+  },
+  {
+    "file": "test/fake/fake_test-115_0.png",
+    "archive": "deepfake_in_the_wild/fake_test/115.tar.gz",
+    "member": "./115/fake/546/3823.png",
+    "sha256": "d023f75d66f89e31aa2aa00ed5fe0f80c44e1e02d96c9f4df354a839d2bd6625"
+  },
+  {
+    "file": "test/fake/fake_test-115_1.png",
+    "archive": "deepfake_in_the_wild/fake_test/115.tar.gz",
+    "member": "./115/fake/546/3828.png",
+    "sha256": "f17fb481b14812e7dae7922d3e7b370aba5c522f9aeee321f714d300ac14003e"
+  },
+  {
+    "file": "test/fake/fake_test-115_2.png",
+    "archive": "deepfake_in_the_wild/fake_test/115.tar.gz",
+    "member": "./115/fake/546/3861.png",
+    "sha256": "e2988d0bb7b016512b6dbf6bae84fe5152b9e6e88de70dd576ec0b3e814d313b"
+  },
+  {
+    "file": "test/fake/fake_test-97_0.png",
+    "archive": "deepfake_in_the_wild/fake_test/97.tar.gz",
+    "member": "./97/fake/32/1211.png",
+    "sha256": "000dc73a8ff7151daec92ea49043d1709578bdf898a5df39ae1b8a85379e1524"
+  },
+  {
+    "file": "test/fake/fake_test-97_1.png",
+    "archive": "deepfake_in_the_wild/fake_test/97.tar.gz",
+    "member": "./97/fake/32/1225.png",
+    "sha256": "00359a9905f2ae96f34f7eeaa8757efc8c7fc21f03f10584ea3ff8a1aaa28a25"
+  },
+  {
+    "file": "test/fake/fake_test-97_2.png",
+    "archive": "deepfake_in_the_wild/fake_test/97.tar.gz",
+    "member": "./97/fake/32/1210.png",
+    "sha256": "b2651047974b2f7c2dacb27e3cf0e6582c321f7d956de1bfc47260415324402e"
+  },
+  {
+    "file": "test/fake/fake_test-75_0.png",
+    "archive": "deepfake_in_the_wild/fake_test/75.tar.gz",
+    "member": "./75/fake/0/1122.png",
+    "sha256": "c990d95694250a7fe7af9e6845bd35aa5eee1f85ee29cef4b75831859d3a4590"
+  },
+  {
+    "file": "test/fake/fake_test-75_1.png",
+    "archive": "deepfake_in_the_wild/fake_test/75.tar.gz",
+    "member": "./75/fake/0/736.png",
+    "sha256": "733707b0fe8aa90bf2be5804dd0d9ea03a8c5e9d925f497353c9eaac75dafb77"
+  },
+  {
+    "file": "test/fake/fake_test-75_2.png",
+    "archive": "deepfake_in_the_wild/fake_test/75.tar.gz",
+    "member": "./75/fake/0/1148.png",
+    "sha256": "e11a5fa6a4b7365a83dc043d6980a5de19315e5607084ef720bd454fbd4cc0a5"
+  },
+  {
+    "file": "test/fake/fake_test-16_0.png",
+    "archive": "deepfake_in_the_wild/fake_test/16.tar.gz",
+    "member": "./16/fake/180/1467.png",
+    "sha256": "7e898abf48ea88d7c2ee9a7054f2112963c13540abb73c62af58cca41d620353"
+  },
+  {
+    "file": "test/fake/fake_test-16_1.png",
+    "archive": "deepfake_in_the_wild/fake_test/16.tar.gz",
+    "member": "./16/fake/180/1414.png",
+    "sha256": "0cb6745d7c631b8e6c40aeef14cbe515a71613306a7b39cf0c11e6bd3e8bc462"
+  },
+  {
+    "file": "test/fake/fake_test-16_2.png",
+    "archive": "deepfake_in_the_wild/fake_test/16.tar.gz",
+    "member": "./16/fake/180/1433.png",
+    "sha256": "35aaf3157b14a7a6d08307e7f1117daa845c998906710cb1a22fd0b762200fc0"
+  },
+  {
+    "file": "test/fake/fake_test-85_0.png",
+    "archive": "deepfake_in_the_wild/fake_test/85.tar.gz",
+    "member": "./85/fake/77/736.png",
+    "sha256": "4af5526862d2d13a7bc9c4d850cd0190cf003cc69a641c9a7f57340a5a9c2b6d"
+  },
+  {
+    "file": "test/fake/fake_test-85_1.png",
+    "archive": "deepfake_in_the_wild/fake_test/85.tar.gz",
+    "member": "./85/fake/77/718.png",
+    "sha256": "91e3ac848ba1dfcf3ca0361ad06f09c35d174a6ef5a4a0563eaacc9334ab02b5"
+  },
+  {
+    "file": "test/fake/fake_test-85_2.png",
+    "archive": "deepfake_in_the_wild/fake_test/85.tar.gz",
+    "member": "./85/fake/77/930.png",
+    "sha256": "3345fc091fdce843e8c8ca207e414d2cf1479a83b31230e4d81d04ff6ec58300"
+  },
+  {
+    "file": "test/fake/fake_test-76_0.png",
+    "archive": "deepfake_in_the_wild/fake_test/76.tar.gz",
+    "member": "./76/fake/0/1122.png",
+    "sha256": "1bd8a2bc6eb0b193228ca0a1d758fc7ac9b64d267e9283289d5e3305afdc21f8"
+  },
+  {
+    "file": "test/fake/fake_test-76_1.png",
+    "archive": "deepfake_in_the_wild/fake_test/76.tar.gz",
+    "member": "./76/fake/0/2280.png",
+    "sha256": "3f40f993f8b1fd96cf97b7977d4c8f5e1fa73d1be5f121c357536c245519243c"
+  },
+  {
+    "file": "test/fake/fake_test-76_2.png",
+    "archive": "deepfake_in_the_wild/fake_test/76.tar.gz",
+    "member": "./76/fake/0/736.png",
+    "sha256": "a80e6ab939cb0908ae40bc1997614b8e1b877434b86d33b9f4f4853327d91058"
+  },
+  {
+    "file": "test/fake/fake_test-30_0.png",
+    "archive": "deepfake_in_the_wild/fake_test/30.tar.gz",
+    "member": "./30/fake/0/168.png",
+    "sha256": "66ba85f0a5aa93cd4f08c8668055affd9adaee5cb329b760684fd99a4db88d2e"
+  },
+  {
+    "file": "test/fake/fake_test-30_1.png",
+    "archive": "deepfake_in_the_wild/fake_test/30.tar.gz",
+    "member": "./30/fake/0/301.png",
+    "sha256": "dc17e0e0b6fefb9b1ecf825baba2938e04071e3183b48b270a06978a5a14cf49"
+  },
+  {
+    "file": "test/fake/fake_test-30_2.png",
+    "archive": "deepfake_in_the_wild/fake_test/30.tar.gz",
+    "member": "./30/fake/0/283.png",
+    "sha256": "6d4dd3b820625bff570b9bf620ce5d82f33607cb9a8b91cd7520a62a5e67a3fe"
+  },
+  {
+    "file": "test/fake/fake_test-1_0.png",
+    "archive": "deepfake_in_the_wild/fake_test/1.tar.gz",
+    "member": "./1/fake/33/1122.png",
+    "sha256": "7fe561adfb03900dd9565a89524756ac765de02894574938f67b7edb6cbfc934"
+  },
+  {
+    "file": "test/fake/fake_test-1_1.png",
+    "archive": "deepfake_in_the_wild/fake_test/1.tar.gz",
+    "member": "./1/fake/33/1148.png",
+    "sha256": "19ae4b740c132c067db08889b8edd099dae5493197b09676b995a3fe5204945d"
+  },
+  {
+    "file": "test/fake/fake_test-1_2.png",
+    "archive": "deepfake_in_the_wild/fake_test/1.tar.gz",
+    "member": "./1/fake/33/1057.png",
+    "sha256": "ed9939e899bafff61d7d2800f269a9d71ae851f27cd4030c3653ccf5ff17ece7"
+  },
+  {
+    "file": "test/real/real_test-44_0.png",
+    "archive": "deepfake_in_the_wild/real_test/44.tar.gz",
+    "member": "./44/real/673/7532.png",
+    "sha256": "bf15f3dbc07d23be104e200197f3f11bde7e7e772ee36aea0006d1aaff78bfa2"
+  },
+  {
+    "file": "test/real/real_test-44_1.png",
+    "archive": "deepfake_in_the_wild/real_test/44.tar.gz",
+    "member": "./44/real/673/7497.png",
+    "sha256": "edb831c2cff71b437487324b5591c25ab2682605ec4809a763596b643232cd3c"
+  },
+  {
+    "file": "test/real/real_test-44_2.png",
+    "archive": "deepfake_in_the_wild/real_test/44.tar.gz",
+    "member": "./44/real/673/7559.png",
+    "sha256": "cc4280fd9cb46fa272ffac55c6b9ebde9632ba38623e69dcf2b01ac2df71670e"
+  },
+  {
+    "file": "test/real/real_test-46_0.png",
+    "archive": "deepfake_in_the_wild/real_test/46.tar.gz",
+    "member": "./46/real/0/1122.png",
+    "sha256": "7ae9a2fb4fa473aad5fbaf0778ede2c39ac0e254de3eafcabc745f89c2eff0c1"
+  },
+  {
+    "file": "test/real/real_test-46_1.png",
+    "archive": "deepfake_in_the_wild/real_test/46.tar.gz",
+    "member": "./46/real/0/736.png",
+    "sha256": "b16f1c1547fa27891bd156f38ab443994638feca5e3d62cfa4a1ac1f01649f8a"
+  },
+  {
+    "file": "test/real/real_test-46_2.png",
+    "archive": "deepfake_in_the_wild/real_test/46.tar.gz",
+    "member": "./46/real/0/1148.png",
+    "sha256": "63b5d3f19d8844bde51581b084260bcd7ccd864ad2caecec2412775b2da24a63"
+  },
+  {
+    "file": "test/real/real_test-41_0.png",
+    "archive": "deepfake_in_the_wild/real_test/41.tar.gz",
+    "member": "./41/real/1/572.png",
+    "sha256": "5935d68dcbb6eec1c34ad7b226ea49bbf97d9c23487555264c82c426e3174dee"
+  },
+  {
+    "file": "test/real/real_test-41_1.png",
+    "archive": "deepfake_in_the_wild/real_test/41.tar.gz",
+    "member": "./41/real/1/561.png",
+    "sha256": "133c2366888615ba209e7980113deddbb635b756c7a4751e6c3ce1cd2d647db3"
+  },
+  {
+    "file": "test/real/real_test-41_2.png",
+    "archive": "deepfake_in_the_wild/real_test/41.tar.gz",
+    "member": "./41/real/1/533.png",
+    "sha256": "4bb3535390f504eb03ae29c71598e639b2b5227b97824d4674a62af74bc42a68"
+  },
+  {
+    "file": "test/real/real_test-69_0.png",
+    "archive": "deepfake_in_the_wild/real_test/69.tar.gz",
+    "member": "./69/real/78/2162.png",
+    "sha256": "76204b6cd831d8d7791deb3854cb74373bd8d09703336c9e2b1c70fef65bdd40"
+  },
+  {
+    "file": "test/real/real_test-69_1.png",
+    "archive": "deepfake_in_the_wild/real_test/69.tar.gz",
+    "member": "./69/real/78/2172.png",
+    "sha256": "c42deb7c2d0ff0917219d376d0b0e36291af62575b2ec7aa57c4165a05d915d1"
+  },
+  {
+    "file": "test/real/real_test-69_2.png",
+    "archive": "deepfake_in_the_wild/real_test/69.tar.gz",
+    "member": "./69/real/78/2244.png",
+    "sha256": "ddd210ed909c0f25e31569adb9009f9e88bb80b00bc0f562a05b42214c674ae5"
+  },
+  {
+    "file": "test/real/real_test-17_0.png",
+    "archive": "deepfake_in_the_wild/real_test/17.tar.gz",
+    "member": "./17/real/4/168.png",
+    "sha256": "dfe01f60a45c4d1272379d4908ace600995d6b7bbcc4e6fcc6c19f92ead70281"
+  },
+  {
+    "file": "test/real/real_test-17_1.png",
+    "archive": "deepfake_in_the_wild/real_test/17.tar.gz",
+    "member": "./17/real/4/301.png",
+    "sha256": "c306e204d8d8686ffe2116d9c7e6e523814f659142dfe9016038d7b9fd890144"
+  },
+  {
+    "file": "test/real/real_test-17_2.png",
+    "archive": "deepfake_in_the_wild/real_test/17.tar.gz",
+    "member": "./17/real/4/283.png",
+    "sha256": "7d75832983d41abb38df03201c38259bb4cd46ef2cc6506f78b147d1bffdb22c"
+  },
+  {
+    "file": "test/real/real_test-28_0.png",
+    "archive": "deepfake_in_the_wild/real_test/28.tar.gz",
+    "member": "./28/real/113/948.png",
+    "sha256": "588f1e61704aab12f900e0e1757d76f867d2d5e38498c5a83a38b65c741587ad"
+  },
+  {
+    "file": "test/real/real_test-28_1.png",
+    "archive": "deepfake_in_the_wild/real_test/28.tar.gz",
+    "member": "./28/real/113/971.png",
+    "sha256": "74207966ef9e375f29884df11eb3842f40819e9189c2516b0c329fff409c544a"
+  },
+  {
+    "file": "test/real/real_test-28_2.png",
+    "archive": "deepfake_in_the_wild/real_test/28.tar.gz",
+    "member": "./28/real/113/980.png",
+    "sha256": "d574b182879733fe02c2db5dde6c7589a363f14df0f46e604ac55bd47724576a"
+  },
+  {
+    "file": "test/real/real_test-104_0.png",
+    "archive": "deepfake_in_the_wild/real_test/104.tar.gz",
+    "member": "./104/real/57/1919.png",
+    "sha256": "01dd8b41b29e41a7b689c5d930bb075d264a83f35287cdb6b405dd52efd57ffc"
+  },
+  {
+    "file": "test/real/real_test-104_1.png",
+    "archive": "deepfake_in_the_wild/real_test/104.tar.gz",
+    "member": "./104/real/57/1953.png",
+    "sha256": "68092c18b3d895074683a3a9a003847db988f0554152f8419904b33741decc8c"
+  },
+  {
+    "file": "test/real/real_test-104_2.png",
+    "archive": "deepfake_in_the_wild/real_test/104.tar.gz",
+    "member": "./104/real/57/1974.png",
+    "sha256": "46dab02380e94bff3896c9f37005417315c115c8793d83cfeb168eff2858c101"
+  },
+  {
+    "file": "test/real/real_test-12_0.png",
+    "archive": "deepfake_in_the_wild/real_test/12.tar.gz",
+    "member": "./12/real/218/1057.png",
+    "sha256": "790edaf0d8ccfb71f8a5418c23f1aa02e9159b83e3b13069c5fbdd0e4dedd862"
+  },
+  {
+    "file": "test/real/real_test-12_1.png",
+    "archive": "deepfake_in_the_wild/real_test/12.tar.gz",
+    "member": "./12/real/218/1064.png",
+    "sha256": "7de8e11d0735d639752aa8218c24282278d59cfaf50027f0abe593020ff1bd11"
+  },
+  {
+    "file": "test/real/real_test-12_2.png",
+    "archive": "deepfake_in_the_wild/real_test/12.tar.gz",
+    "member": "./12/real/218/1086.png",
+    "sha256": "f07d5516a6510e52869203c637fdf1cb20c39a049be0b878c557134aa8f28aff"
+  },
+  {
+    "file": "test/real/real_test-19_0.png",
+    "archive": "deepfake_in_the_wild/real_test/19.tar.gz",
+    "member": "./19/real/26/736.png",
+    "sha256": "99928195e23fe155199f8fa4e2f216c8a045b379e08dc15c8789b596f00dc839"
+  },
+  {
+    "file": "test/real/real_test-19_1.png",
+    "archive": "deepfake_in_the_wild/real_test/19.tar.gz",
+    "member": "./19/real/26/718.png",
+    "sha256": "76d29dc3b94a6c4222d19a877404e53b6e58c2c3abb24e47bec0e57257dac284"
+  },
+  {
+    "file": "test/real/real_test-19_2.png",
+    "archive": "deepfake_in_the_wild/real_test/19.tar.gz",
+    "member": "./19/real/26/745.png",
+    "sha256": "ca563734b975ba184852788875c49ed68454c6deeada00c467923b633251ae07"
+  },
+  {
+    "file": "test/real/real_test-52_0.png",
+    "archive": "deepfake_in_the_wild/real_test/52.tar.gz",
+    "member": "./52/real/5/344.png",
+    "sha256": "e93c32bdf3700674d1db40262e6f37c5d634a3d07d3e3bd6845885a37a777643"
+  },
+  {
+    "file": "test/real/real_test-52_1.png",
+    "archive": "deepfake_in_the_wild/real_test/52.tar.gz",
+    "member": "./52/real/5/354.png",
+    "sha256": "f183634fbbf6033e389ddc5b713a5fee1aef119e7fbe8032e42b11a28fe83356"
+  },
+  {
+    "file": "test/real/real_test-52_2.png",
+    "archive": "deepfake_in_the_wild/real_test/52.tar.gz",
+    "member": "./52/real/5/369.png",
+    "sha256": "83bc3713dcb33d2db8ae5385cbd2ec2321e42f22c15ff70e74d8c673f4394a9c"
+  },
+  {
+    "file": "test/real/real_test-27_0.png",
+    "archive": "deepfake_in_the_wild/real_test/27.tar.gz",
+    "member": "./27/real/0/1122.png",
+    "sha256": "2a738b7f1a7fb1b8eb2322842cfe5f506bb3af1ab21cf4836ab8584707472f8f"
+  },
+  {
+    "file": "test/real/real_test-27_1.png",
+    "archive": "deepfake_in_the_wild/real_test/27.tar.gz",
+    "member": "./27/real/0/736.png",
+    "sha256": "28d3ce6229edad6179f1380a87ebb64f277a30531f17f18f0b24bff9835acac8"
+  },
+  {
+    "file": "test/real/real_test-27_2.png",
+    "archive": "deepfake_in_the_wild/real_test/27.tar.gz",
+    "member": "./27/real/0/1148.png",
+    "sha256": "afb90bbe0bc8d7353d2864022d41321a8a1b78f71f2a532380e0f9feb52313ed"
+  },
+  {
+    "file": "test/real/real_test-72_0.png",
+    "archive": "deepfake_in_the_wild/real_test/72.tar.gz",
+    "member": "./72/real/154/3267.png",
+    "sha256": "6b3b620c19926bb5419d7daf1cab955d8c42778905fdb2f4b5aaf96de1ee4c23"
+  },
+  {
+    "file": "test/real/real_test-72_1.png",
+    "archive": "deepfake_in_the_wild/real_test/72.tar.gz",
+    "member": "./72/real/154/3263.png",
+    "sha256": "63c9471c39c5879946b59c96501c53c36079e2cf90efe1a57d0cc59ad9f38b79"
+  },
+  {
+    "file": "test/real/real_test-72_2.png",
+    "archive": "deepfake_in_the_wild/real_test/72.tar.gz",
+    "member": "./72/real/154/3248.png",
+    "sha256": "85be6246c7063735f1458281000427cdc3cc07399840c3ebc32eae655846f29c"
+  },
+  {
+    "file": "test/real/real_test-32_0.png",
+    "archive": "deepfake_in_the_wild/real_test/32.tar.gz",
+    "member": "./32/real/167/1168.png",
+    "sha256": "b49572fb4fdc860d54cd9485316f19db63aca891262a74c7966c0112387cbd6b"
+  },
+  {
+    "file": "test/real/real_test-32_1.png",
+    "archive": "deepfake_in_the_wild/real_test/32.tar.gz",
+    "member": "./32/real/167/1211.png",
+    "sha256": "f565e8595c1a53f02c56637214ec93a83a7749fbba6393038fafa6ca177a91a4"
+  },
+  {
+    "file": "test/real/real_test-32_2.png",
+    "archive": "deepfake_in_the_wild/real_test/32.tar.gz",
+    "member": "./32/real/167/1167.png",
+    "sha256": "f3a8b2d3b83183b386e8369516200f030ed7e29201d810500941d4f9a3fe6ecc"
+  },
+  {
+    "file": "test/real/real_test-57_0.png",
+    "archive": "deepfake_in_the_wild/real_test/57.tar.gz",
+    "member": "./57/real/33/601.png",
+    "sha256": "2a83f891f04b6d6284c6946687611932ab9d9e86cc1b1034d463d40cd4372139"
+  },
+  {
+    "file": "test/real/real_test-57_1.png",
+    "archive": "deepfake_in_the_wild/real_test/57.tar.gz",
+    "member": "./57/real/33/572.png",
+    "sha256": "2d99f23877e586a92f2589f498785916405eeed475fc2e84a303f2fbddfc363d"
+  },
+  {
+    "file": "test/real/real_test-57_2.png",
+    "archive": "deepfake_in_the_wild/real_test/57.tar.gz",
+    "member": "./57/real/33/657.png",
+    "sha256": "297983eb547e5fdbd449dc8dae9357c6d5c89a22357fc98a1e7b2bd88e922415"
+  },
+  {
+    "file": "test/real/real_test-6_0.png",
+    "archive": "deepfake_in_the_wild/real_test/6.tar.gz",
+    "member": "./6/real/546/4103.png",
+    "sha256": "31f401675c951ef669d38c2156d1d047adf5978090caabd74deef87ec004facd"
+  },
+  {
+    "file": "test/real/real_test-6_1.png",
+    "archive": "deepfake_in_the_wild/real_test/6.tar.gz",
+    "member": "./6/real/546/4128.png",
+    "sha256": "799e820f2f082cc97dc8b9bceaf4eac40f22d7451bd2cce52ceea71fe299646d"
+  },
+  {
+    "file": "test/real/real_test-6_2.png",
+    "archive": "deepfake_in_the_wild/real_test/6.tar.gz",
+    "member": "./6/real/546/4098.png",
+    "sha256": "79d32287d404afa9f167a2017e8a17b65657674475b5c008f5f00c4da0264525"
+  },
+  {
+    "file": "test/real/real_test-83_0.png",
+    "archive": "deepfake_in_the_wild/real_test/83.tar.gz",
+    "member": "./83/real/216/2648.png",
+    "sha256": "287712e92f0423ce6c71ac78720c4d918a5bf0ab377b0957b78646fb55f54f45"
+  },
+  {
+    "file": "test/real/real_test-83_1.png",
+    "archive": "deepfake_in_the_wild/real_test/83.tar.gz",
+    "member": "./83/real/216/2649.png",
+    "sha256": "de50da759d8f8fea5b362c55ca78bfb549377a63c165712d9bd0b4ef2bccc50a"
+  },
+  {
+    "file": "test/real/real_test-83_2.png",
+    "archive": "deepfake_in_the_wild/real_test/83.tar.gz",
+    "member": "./83/real/216/2684.png",
+    "sha256": "516e862da6e7ad3655bab859cba4b0087dcd2c9e0d9183e353bfa004fe650737"
+  },
+  {
+    "file": "test/real/real_test-84_0.png",
+    "archive": "deepfake_in_the_wild/real_test/84.tar.gz",
+    "member": "./84/real/62/1148.png",
+    "sha256": "e736c3090e476fa2b22a6a47fe3ff9f407899f632bcc7aee2eb67d4d5c46cc06"
+  },
+  {
+    "file": "test/real/real_test-84_1.png",
+    "archive": "deepfake_in_the_wild/real_test/84.tar.gz",
+    "member": "./84/real/62/1168.png",
+    "sha256": "1b2a11e9501abb319b792aa3f7a5866faf259ced9706d6a5db049698ba31a962"
+  },
+  {
+    "file": "test/real/real_test-84_2.png",
+    "archive": "deepfake_in_the_wild/real_test/84.tar.gz",
+    "member": "./84/real/62/1159.png",
+    "sha256": "436558f1d6c441a2b8cb1a9872885bad3177accb63ff50d4c7fcd30caf4bd885"
+  },
+  {
+    "file": "test/real/real_test-86_0.png",
+    "archive": "deepfake_in_the_wild/real_test/86.tar.gz",
+    "member": "./86/real/225/829.png",
+    "sha256": "6919645628bee0530352d60ffefcfaf17aab90776fc8d55d7c43f37e5c5e34c6"
+  },
+  {
+    "file": "test/real/real_test-86_1.png",
+    "archive": "deepfake_in_the_wild/real_test/86.tar.gz",
+    "member": "./86/real/225/811.png",
+    "sha256": "14fea4711e052a32cb163629f4af51b35c050f4f5ddc68ec3c0865afc57bc16a"
+  },
+  {
+    "file": "test/real/real_test-86_2.png",
+    "archive": "deepfake_in_the_wild/real_test/86.tar.gz",
+    "member": "./86/real/225/828.png",
+    "sha256": "34615d5dbc8f51a7c9c3453cf8bf95589c3d513fa4980b052be2bff306c6e8c5"
+  }
+]

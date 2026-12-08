@@ -13,16 +13,19 @@ REPO = "xingjunm/WildDeepfake"
 BASE = f"https://huggingface.co/datasets/{REPO}/resolve/{REV}/"
 
 
-def plan():
+def plan(replication=False):
     jobs = []
     for label in ("fake", "real"):
-        for source in ("train", "test"):
+        for source in (("test",) if replication else ("train", "test")):
             directory = f"deepfake_in_the_wild/{label}_{source}"
             url = f"https://huggingface.co/api/datasets/{REPO}/tree/{REV}/{directory}?limit=1000"
             with urlopen(url, timeout=60) as response:
                 files = [v["path"] for v in json.load(response) if v["path"].endswith(".tar.gz")]
             files.sort(key=lambda path: sha256(("42:" + path).encode()).digest())
             count = 60 if source == "train" else 24
+            if replication:
+                files = files[24:42]
+                count = 18
             if len(files) < count:
                 raise ValueError(f"Too few archives in {directory}")
             for i, path in enumerate(files[:count]):
@@ -53,7 +56,7 @@ def sample(root, job):
     raise ValueError(f"Too few frames in {path}")
 
 
-def prepare(root):
+def prepare(root, replication=False):
     root.mkdir(exist_ok=False, parents=True)
 
     def fetch(job):
@@ -66,11 +69,13 @@ def prepare(root):
                 time.sleep(2 ** attempt)
 
     with ThreadPoolExecutor(8) as pool:
-        rows = [row for group in pool.map(fetch, plan()) for row in group]
+        rows = [row for group in pool.map(fetch, plan(replication)) for row in group]
     (root / "manifest.json").write_text(json.dumps(rows, indent=2) + "\n", encoding="utf8", newline="\n")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)
-    prepare(parser.parse_args().output)
+    parser.add_argument("--replication", action="store_true", help="Fetch the next 18 test archives per class.")
+    args = parser.parse_args()
+    prepare(args.output, args.replication)
