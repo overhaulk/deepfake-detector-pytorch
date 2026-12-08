@@ -24,3 +24,16 @@ python forensic_detector.py evaluate weights.safetensors data/archive-benchmark 
 python forensic_detector.py predict weights.safetensors face.png rule.json
 ~~~
 
+
+## Two-model comparison and replication
+
+The ensemble averages the two signed margins (fake score minus that model's validation threshold). A nonnegative margin predicts fake. The archive decision uses the average of its three frame margins. Both decision rules are shipped in the evaluation directory. Download each upstream checkpoint once using the pinned links above.
+
+~~~sh
+python ensemble_detector.py predict clip.safetensors dino.safetensors face.png
+python ensemble_detector.py original clip.safetensors dino.safetensors data/archive-benchmark
+python prepare_benchmark.py data/replication --replication
+python ensemble_detector.py replication clip.safetensors dino.safetensors data/replication
+~~~
+
+The replication uses archives 25 through 42 per class in the same deterministic hash order as the original sampler. Its published manifest contains 108 frames from 36 archives. The evaluator checks for any shared archive path or frame digest with the original training, validation and test data. Related identities or source videos may still exist across archives.
