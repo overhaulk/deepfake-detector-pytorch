@@ -1,5 +1,42 @@
 # Deepfake detection with PyTorch
 
+A CPU image classifier for cropped face frames. On a balanced sample of the official WildDeepfake test partition, the detector correctly classified **33 of 48 archives (68.75%)** after averaging three frame scores per archive. [Trained checkpoint](https://github.com/overhaulk/deepfake-detector-pytorch/releases/tag/v0.2.0) · [Scores for every test frame](evaluation/archive-benchmark.json)
+
+| Evaluation unit | Starter CNN on this split | MobileNetV3 + texture features |
+| --- | ---: | ---: |
+| Archive accuracy (48 archives) | 28/48 · 58.33% | 33/48 · 68.75% |
+| Frame accuracy (144 frames) | 83/144 · 57.64% | 88/144 · 61.11% |
+| Archive ROC-AUC | 0.582 | 0.625 |
+| Frame fake-class F1 | 0.659 | 0.594 |
+
+The new model flagged 16 of 24 fake archives and incorrectly flagged 7 of 24 real archives. It makes fewer false alarms but misses more fakes than the starter CNN. The sample covers a single dataset. Archive grouping and exact-byte overlap checks cannot establish independence of identities or original videos. Performance on full videos, uncropped faces, unseen datasets and new manipulation methods remains unmeasured.
+
+## Run a prediction
+
+Use Python 3.13 and download the trusted detector.pt from release v0.2.0. Supply an already-cropped face image. The score is a classifier output with fake as the positive class. Its calibration as a probability of forgery has not been evaluated.
+
+~~~sh
+python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.7.1 torchvision==0.22.1
+python -m pip install -r requirements-benchmark.txt
+python detector.py detector.pt face.png
+~~~
+
+Checkpoint SHA-256 is 4d8f0ff06c0f34950e8500ee001840d7cdd905f8d971f8ba19339e0731a61415.
+
+## Reproduce the experiment
+
+~~~sh
+python prepare_benchmark.py data/archive-benchmark
+python train_detector.py data/archive-benchmark artifacts/archive-run
+python -m unittest -v
+~~~
+
+Use a new data directory for preparation. The sampler pins the upstream dataset revision, deterministically orders archive paths by hash, and reads the first three PNG entries per archive. This favors nearby frames and limits temporal coverage. Each class contributes 48 training and 12 validation archives from the upstream training partition, plus 24 archives from the upstream test partition. The public manifest records each source member and file digest. [Frame manifest](evaluation/frame-manifest.json) · [Upstream WildDeepfake dataset](https://huggingface.co/datasets/xingjunm/WildDeepfake)
+
+The frozen ImageNet MobileNetV3-Small encoder supplies visual embeddings. Intensity differences at three distances supply texture features. The scaler and logistic regression fit training frames. Nine candidate combinations of regularization and threshold are compared on validation archive accuracy before scoring the test set. The released model bundles the encoder and fitted linear head for local inference without a network request. The smaller CNN is retrained on the same sample for comparison. Codex assisted with implementation, testing and evaluation.
+
+## Historical starter study
+
 An EfficientNet-B0 training experiment on a small WildDeepfake frame subset. The previously quoted ROC-AUC of 0.964 is withdrawn as evidence of detector quality. The test set contains just one source sequence per class. Adjacent frames from either sequence cannot establish how the detector ranks unseen videos.
 
 ## Reproduce the split audit
