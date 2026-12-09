@@ -1,5 +1,7 @@
 # Deepfake detection with PyTorch
 
+Project code is available under the [MIT License](LICENSE). See the [dataset notes](DATASET.md) and [upstream model cards](FORENSIC_MODEL.md#checkpoints) for the data and pretrained weights.
+
 ## Held-out accuracy
 
 The FaceForensics++ specialist with a WildDeepfake-trained linear head reached **79.17% archive accuracy and 77.08% frame accuracy** on the original benchmark. A second test used 36 additional archives with the decision rules frozen. The two-model ensemble reached the 78% frame target on this replication and fell one correct archive short of the archive target. Neither candidate met both targets on either cohort.
